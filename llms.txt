@@ -4,9 +4,12 @@
 
 Chicago LEAD was founded by Northwestern University and Northeastern Illinois University, with support from the National Science Foundation and the Illinois Innovation Voucher Program. Its four partner universities are Northwestern University, Northeastern Illinois University, Illinois Tech, and the University of Illinois Urbana-Champaign.
 
-## Affiliation and Scope
+Important context:
 
-Chicago LEAD is a cross-university initiative involving students and faculty from universities across the Chicago area, including Northwestern University, Northeastern Illinois University, Illinois Tech, and the University of Illinois Urbana-Champaign. The program’s work with each institution follows the applicable institutional and program arrangements.
+- Chicago LEAD is a cross-university initiative involving students and faculty from its four partner universities. The program’s work with each institution follows the applicable institutional and program arrangements.
+- Teams of three to five students work with Chicago organizations on genuine business problems involving relevant data, real users, and measurable value.
+- Projects typically run for ten weeks. Faculty mentors guide technical work, client communication, problem definition, agile development, and handoff.
+- Past projects have included data pipelines, content authoring platforms, research assistants, time-saving automations, and recommendation systems.
 
 ## Core Pages
 
@@ -22,22 +25,18 @@ Chicago LEAD is a cross-university initiative involving students and faculty fro
 - [Student Opportunities](https://www.chicago-lead.org/students/): For students interested in cross-university AI project teams. Contact [Chicago LEAD by email](mailto:harper.pack@northwestern.edu?subject=Chicago%20LEAD%20Student%20Project) to get started.
 - [Educational Partnerships](mailto:harper.pack@northwestern.edu?subject=Chicago%20LEAD%20Educational%20Partner): Schools and educational institutions can contact Chicago LEAD to discuss integrating LEAD into their experiential learning programs.
 
-## News Articles
+## News
 
 - [Bring a Real Problem to the Next LEAD Cohort](https://www.chicago-lead.org/posts/news-project-submissions.html): Call for Chicago organizations to submit a real project for a future ten-week student engagement.
 - [Spring 2026: Record Six Projects](https://www.chicago-lead.org/posts/news-spring-2026.html): Spring 2026 cohort recap with six company projects delivered by students from four partner schools.
 - [LEAD Alumni in Pilsen](https://www.chicago-lead.org/posts/news-pilsen-alumni.html): Alumni community update from the RitchieBot Chicago premiere, with a [video from the Pilsen event](https://www.youtube.com/watch?v=xR3HvwJT7so).
 - [LEAD Research at ACM RESPECT 2026](https://www.chicago-lead.org/posts/news-acm-respect-2026.html): Published paper by Harper Pack, Marcelo O. Sztainberg, and Kristian J. Hammond on LEAD's experiential AI education model.
 - [FORGE opens a new place to build with AI](https://www.chicago-lead.org/posts/news-forge-launch.html): May 4, 2026 soft launch of Northwestern's AI Makerspace program at The Garage in Evanston, with 3-6 student teams working on 8-10 week applied projects alongside faculty, staff, and industry partners.
+
+## Optional
+
 - [Record Applicant Pool Opens 2026](https://www.chicago-lead.org/posts/news-record-applicants.html): Update on the 2026 student applicant pool.
 - [A New NSF Grant Gives LEAD Room to Grow](https://www.chicago-lead.org/posts/news-nsf-grant-2025.html): 2025 NSF Standard Grant award 2435186, awarded to Northeastern Illinois University with Northwestern University as regional collaborator. See the [official NSF award record](https://www.nsf.gov/awardsearch/show-award?AWD_ID=2435186). The post also describes Illinois Innovation Voucher-supported work connecting university expertise with Illinois businesses and links to the [State of Illinois announcement](https://www.illinois.gov/news/release.html?releaseid=32167).
 - [From Chicago LEAD to AI Product Management](https://www.chicago-lead.org/posts/news-shreyas-lele-2025.html): January 21, 2025 profile of program alumnus Shreyas Lele's work as an AI product manager at Palo Alto Networks, based on Northwestern's [McCormick profile](https://www.mccormick.northwestern.edu/artificial-intelligence/inside-our-program/stories/2025/securing-the-cloud.html).
 - [Milan McGraw Breaks Through in AI and Machine Learning](https://www.chicago-lead.org/posts/news-milan-mcgraw-2023.html): January 31, 2023 profile of program alumnus Milan McGraw's work in AI and machine learning, based on Northwestern's [McCormick profile](https://www.mccormick.northwestern.edu/artificial-intelligence/inside-our-program/stories/2023/the-ceiling-buster.html).
 - [Before Chicago LEAD: the AI Student Consulting Program](https://www.chicago-lead.org/posts/news-ai-student-consulting-2022.html): Historical overview of the program's earlier identity and its 2022 coverage by [Paperspace](https://blog.paperspace.com/1871-innovation-hub-chicago/), which describes a partnership among 1871, Northwestern University, and Northeastern Illinois University.
-
-## Key Facts
-
-- Projects pair teams of three to five students from partner universities with Chicago organizations.
-- Each project typically runs for ten weeks and focuses on a genuine business problem, relevant data, real users, and measurable value.
-- Faculty mentors guide teams through technical work, client communication, problem definition, agile development, and handoff.
-- Past project work includes data pipelines, content authoring platforms, research assistants, time-saving automations, and recommendation systems.
